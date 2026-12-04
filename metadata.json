@@ -1,0 +1,8 @@
+{
+  "name": "AI Data Storyteller",
+  "description": "Upload CSV, Excel, PDF, DOCX, or TXT datasets and get instant Gemini-powered statistical analysis, structured data stories, interactive charts, and natural language Q&A.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
